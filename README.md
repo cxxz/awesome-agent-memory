@@ -105,6 +105,8 @@ A curated list of projects on **memory systems of AI agents**.
 * **[MCP-Titan](https://github.com/henryhawke/mcp-titan)** – Experimental **neural memory engine** integrating **online vector processing** and **TensorFlow.js learning loops**, enabling live memory update and auto-retention control. 
 
 
+* **[MemoryRouter](https://memoryrouter.ai)** – **Hosted** memory vault reached over a remote **Streamable HTTP MCP** endpoint; one OAuth-selected vault is shared by ChatGPT, Claude, Codex, Cursor and other clients, so a fact saved in one client is recalled in another. Proprietary service with a public SDK at [memoryrouter-sdk](https://github.com/John-Rood/memoryrouter-sdk).
+
 * **[Redis Agent Memory Server](https://github.com/redis/agent-memory-server)** – Redis-powered memory with **REST + MCP**, **two-tier memory** (session/long-term), configurable extraction, and pluggable vector backends.
 
 ## Contributing
