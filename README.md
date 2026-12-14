@@ -106,6 +106,7 @@ A curated list of projects on **memory systems of AI agents**.
 
 
 * **[Redis Agent Memory Server](https://github.com/redis/agent-memory-server)** – Redis-powered memory with **REST + MCP**, **two-tier memory** (session/long-term), configurable extraction, and pluggable vector backends.
+* **[ContextNest MCP Server](https://github.com/PromptOwl/ContextNest)** – **Approved, versioned Markdown** knowledge for agents over MCP, where a person approves changes before agents read them; hash-chained version history (engine, CLI and MCP server AGPL-3.0; spec Apache-2.0; MCP).
 
 ## Contributing
 
