@@ -107,6 +107,8 @@ A curated list of projects on **memory systems of AI agents**.
 
 * **[Redis Agent Memory Server](https://github.com/redis/agent-memory-server)** – Redis-powered memory with **REST + MCP**, **two-tier memory** (session/long-term), configurable extraction, and pluggable vector backends.
 
+* **[Excellent](https://www.excellent.so/facts/memory)** – **Local memory engine** with **no generative model or embeddings**; searches agent session history over **MCP**. Proprietary (free), Rust. OmniMemEval: 75.88 on BEAM 100K (2nd of 16), 62.87 on BEAM 10M, 83.80 on LongMemEval-S ([results](https://github.com/MemTensor/OmniMemEval/blob/main/docs/user_memory/results.md)).
+
 ## Contributing
 
 Contributions are welcome! If a project belongs here, open an issue or PR with:
