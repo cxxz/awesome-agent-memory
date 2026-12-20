@@ -106,6 +106,7 @@ A curated list of projects on **memory systems of AI agents**.
 
 
 * **[Redis Agent Memory Server](https://github.com/redis/agent-memory-server)** – Redis-powered memory with **REST + MCP**, **two-tier memory** (session/long-term), configurable extraction, and pluggable vector backends.
+* **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** – MIT-licensed **MCP server** connecting Claude Code, Codex, and MCP agents to **local screen history** captured by the ReMynd desktop app for macOS and Windows, stored on your computer by default.
 
 ## Contributing
 
