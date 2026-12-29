@@ -48,6 +48,7 @@ A curated list of projects on **memory systems of AI agents**.
 
 * **[Persistent AI Memory System](https://github.com/Savantskie/persistent-ai-memory)** – Persistent, searchable memory plus **tool-usage logs**, deduping/self-reflection, and cross-conversation sync.
 
+* **[EverOS](https://github.com/EverMind-AI/EverOS)** – Local-first memory runtime that stores conversations, files, and agent trajectories as **editable Markdown**, with local SQLite and LanceDB indexes for fast retrieval and self-evolving reuse. Portable across coding agents via **MCP** (Claude Code, Codex, Cursor), self-hosted or cloud, Apache-2.0.
 ## Memory Modules in Existing Agent Frameworks
 
 * **[Ars Contexta](https://github.com/agenticnotetaking/arscontexta)** – A **second brain** for your agent. A **Claude Code plugin** that generates complete knowledge systems from conversation — you describe how you think and work, and the engine derives a **cognitive architecture** (folder structure, context files, processing pipeline, hooks, navigation maps, and note templates) tailored to your domain and backed by **249 research claims**. No templates, no configuration — just conversation.
